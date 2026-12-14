@@ -1,6 +1,6 @@
 # Samiullah Malik
 
-I build data pipelines and event-driven applications in Karachi, Pakistan. My projects explore how data moves between systems, from scheduling PostgreSQL extracts with Apache Airflow to streaming stock index records through Kafka.
+I build data pipelines and event-driven applications in Pakistan. My projects explore how data moves between systems, from scheduling PostgreSQL extracts with Apache Airflow to streaming stock index records through Kafka.
 
 ## Selected projects
 
