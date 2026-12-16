@@ -6,6 +6,10 @@ I build and operate real-time market data pipelines and cloud data warehouses fo
 
 [Run the demo and see what happens when Flink falls behind.](https://samiullahmalikk.vercel.app/#pipeline)
 
+[![Simulated NVDA trades form one-minute candlesticks. Each trade updates the close and volume, and the wicks show the high and low.](assets/market-candles.gif)](https://samiullahmalikk.vercel.app/work/real-time-market-data/)
+
+[Inspect the trades behind each candle.](https://samiullahmalikk.vercel.app/work/real-time-market-data/)
+
 ## Selected projects
 
 | Project | What it does |
