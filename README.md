@@ -1,6 +1,10 @@
 # Samiullah Malik
 
-I build data pipelines and event-driven applications in Pakistan. My projects explore how data moves between systems, from scheduling PostgreSQL extracts with Apache Airflow to streaming stock index records through Kafka.
+I build and operate real-time market data pipelines and cloud data warehouses for financial applications.
+
+[![Synthetic trades flow from Market feed through Ingestion and Kafka, queue before Flink when it slows, then drain through TimescaleDB to the Price API as Flink catches up.](assets/market-data-pipeline.gif)](https://samiullahmalikk.vercel.app/#pipeline)
+
+[Run the demo and see what happens when Flink falls behind.](https://samiullahmalikk.vercel.app/#pipeline)
 
 ## Selected projects
 
